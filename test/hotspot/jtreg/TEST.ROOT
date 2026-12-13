@@ -106,6 +106,8 @@ requires.properties= \
 # Minimum jtreg version
 requiredVersion=8.2.1+1
 
+timeout.default.seconds=100
+
 # Path to libraries in the topmost test directory. This is needed so @library
 # does not need ../../../ notation to reach them
 external.lib.roots = ../../../
